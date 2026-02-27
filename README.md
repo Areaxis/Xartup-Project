@@ -1,16 +1,117 @@
-# React + Vite
+# Xartup
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Xartup is a startup discovery and research platform designed for venture sourcing. It allows users to explore companies, enrich startup data, organize companies into lists, and save reusable search filters.
 
-Currently, two official plugins are available:
+This project was built as part of a VC sourcing assignment and demonstrates a full-stack workflow with a modern frontend and Node.js backend.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+### Company Discovery
+* Browse and search startup companies
+* Filter by category
+* Sort by name, employees, or stage
+* Pagination support
+### Company Enrichment
+* Fetch additional company insights using website data
+* Extract summaries, keywords, and key information
+### Lists (Research Buckets)
+* Create custom lists
+* Add companies to lists
+* Remove companies from lists
+* Organize research into structured buckets
+### Saved Searches
+* Save custom search filters
+* Reapply searches instantly
+* Delete saved searches
+### Authentication
+* Register and login users
+* JWT-based authentication
+* Persistent sessions using localStorage
 
-## React Compiler
+## Tech Stack
+### Frontend
+* React (Vite)
+* Redux Toolkit
+* React Router
+* Tailwind CSS
+* Axios
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Backend
+* Node.js
+* Express.js
+* MongoDB with Mongoose
+* JWT Authentication
+* Cheerio (for enrichment scraping)
 
-## Expanding the ESLint configuration
+## Project Structure
+```
+Xartup/
+│
+├── src/                  # Frontend
+│   ├── api/
+│   ├── components/
+│   ├── pages/
+│   ├── data/
+│   ├── utils/
+│   ├── store.js
+│   └── main.jsx
+│
+├── NodeJS/               # Backend
+│   ├── config/
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── server.js
+│   └── .env
+│
+└── README.md
+```
+## Installation
+1. Clone the repository
+```bash
+git clone https://github.com/Areaxis/Xartup-Project.git
+cd Xartup-Project
+```
+2. Install frontend dependencies
+```bash
+cd src
+npm install
+```
+3. Install backend dependencies
+```bash
+cd ../NodeJS
+npm install
+```
+## Environment Variables
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Create a .env file inside the NodeJS folder:
+```
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+```
+## Running the Project
+### Start Backend
+```bash
+cd NodeJS
+npm start
+```
+### Start Frontend
+```bash
+cd src
+npm run dev
+```
+
+Frontend runs on:
+```bash
+http://localhost:5173
+```
+Backend runs on:
+```bash
+http://localhost:5000
+```
+
+## Author
+
+### Khriesezo Peseyie
+GitHub: https://github.com/Areaxis
+LinkedIn: https://www.linkedin.com/in/khriesezo-peseyie
